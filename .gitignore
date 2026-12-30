@@ -1,0 +1,6 @@
+riwayat_spam.csv
+spam_detector_gui.py
+__pycache__/
+*.pyc
+.venv/
+venv/
